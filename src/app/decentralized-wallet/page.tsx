@@ -364,6 +364,29 @@ export default function DecentralizedWalletPage() {
           ))}
         </div>
 
+        <section className="bg-white rounded-2xl shadow-lg p-6 mb-12">
+          <h2 className="text-xl font-bold text-gray-900 mb-3">Rehearse recovery for a shared wallet</h2>
+          <p className="text-gray-600 mb-3">
+            A 2-of-3 wallet needs two of its three signing keys. Backing up one signer is only part of
+            the recovery plan. Keep a separate record of the wallet configuration, including the
+            required number of signatures and how the cosigners are identified. Keep each signer&apos;s
+            recovery words private and separate from the other signers&apos; backups.
+          </p>
+          <p className="text-gray-600 mb-3">
+            With a fresh, unfunded practice wallet, take one signer out of the exercise. On a separate
+            device, reconstruct the wallet configuration and check that it derives the same first
+            receiving address. Then confirm that two signers can collect the required signatures on a
+            practice request without broadcasting it. If the address or approvals differ, record what
+            is missing before you try again.
+          </p>
+          <p className="text-sm text-gray-600">
+            For a worked example of the configuration and key requirements, see{' '}
+            <a className="text-orange-600 underline" href="https://ownbit.io/en/bitcoin-multisig-wallet/">
+              Ownbit&apos;s Bitcoin multisig recovery documentation
+            </a>.
+          </p>
+        </section>
+
         {/* Call to Action */}
         <div className="bg-linear-to-r from-orange-500 to-bitcoin-orange rounded-2xl p-8 text-white">
           <div className="text-center">
